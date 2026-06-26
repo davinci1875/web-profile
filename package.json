@@ -12,5 +12,13 @@
   "type": "commonjs",
   "dependencies": {
     "express": "^5.2.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/davinci1875/web-profile.git"
+  },
+  "bugs": {
+    "url": "https://github.com/davinci1875/web-profile/issues"
+  },
+  "homepage": "https://github.com/davinci1875/web-profile#readme"
 }
